@@ -4,6 +4,7 @@ import { Footer } from './components/Footer';
 import { LanguageProvider } from './contexts/LanguageContext';
 import { Navbar } from './components/Navbar';
 import { SmoothScroll } from './components/SmoothScroll';
+import { headCleanupScript } from './components/headCleanupScript';
 import { themeInitScript } from './components/themeScript';
 import { introInitScript } from './components/home/introStorage';
 import { WhatsAppFloat } from './components/WhatsAppFloat';
@@ -67,7 +68,7 @@ export default function RootLayout({
     <html lang="pt-BR" data-theme="dark" suppressHydrationWarning className={`${interTight.variable} ${jetbrainsMono.variable} ${bigShoulders.variable}`}>
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <script dangerouslySetInnerHTML={{ __html: themeInitScript + introInitScript }} />
+        <script dangerouslySetInnerHTML={{ __html: headCleanupScript + themeInitScript + introInitScript }} />
       </head>
       <body>
         <LanguageProvider>
