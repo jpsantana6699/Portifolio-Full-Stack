@@ -1,16 +1,18 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter_Tight, JetBrains_Mono } from 'next/font/google';
+import { Big_Shoulders, Inter_Tight, JetBrains_Mono } from 'next/font/google';
 import { Footer } from './components/Footer';
 import { LanguageProvider } from './contexts/LanguageContext';
 import { Navbar } from './components/Navbar';
 import { SmoothScroll } from './components/SmoothScroll';
-import { themeInitScript } from './components/ThemeToggle';
+import { themeInitScript } from './components/themeScript';
+import { introInitScript } from './components/home/introStorage';
 import { WhatsAppFloat } from './components/WhatsAppFloat';
 import { yearsOfExperience } from './data/site';
 import './globals.css';
 
 const interTight = Inter_Tight({ subsets: ['latin'], variable: '--font-inter-tight' });
 const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrains-mono' });
+const bigShoulders = Big_Shoulders({ subsets: ['latin'], weight: ['700', '800', '900'], variable: '--font-big-shoulders' });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://joaopedrotech.netlify.app';
 
@@ -62,10 +64,10 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="pt-BR" data-theme="dark" suppressHydrationWarning className={`${interTight.variable} ${jetbrainsMono.variable}`}>
+    <html lang="pt-BR" data-theme="dark" suppressHydrationWarning className={`${interTight.variable} ${jetbrainsMono.variable} ${bigShoulders.variable}`}>
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript + introInitScript }} />
       </head>
       <body>
         <LanguageProvider>

@@ -12,8 +12,8 @@ export default function NotFound() {
     <main>
       <Spotlight className="flex min-h-svh items-center px-4">
         <div className="mx-auto max-w-6xl text-center">
-          <p className="font-mono text-[28vw] font-semibold leading-none tracking-tighter text-paper/10 md:text-[16rem]">404</p>
-          <h1 className="-mt-6 text-3xl font-semibold tracking-tight md:-mt-12 md:text-5xl">{t('notFoundTitle')}</h1>
+          <p className="font-condensed text-[34vw] font-black leading-none text-paper/10 md:text-[18rem]">404</p>
+          <h1 className="-mt-6 font-condensed text-5xl font-black uppercase md:-mt-12 md:text-7xl">{t('notFoundTitle')}</h1>
           <Link
             href="/"
             className="group mt-10 inline-flex items-center gap-2 rounded-full border border-line bg-ink-2 px-6 py-3.5 font-medium transition-colors hover:border-accent/50"

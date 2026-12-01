@@ -25,7 +25,7 @@ export function PageHeader({ label, title, subtitle, children }: PageHeaderProps
         >
           {label}
         </motion.p>
-        <h1 className="mt-5 max-w-4xl overflow-hidden text-4xl font-semibold leading-[1.02] tracking-tighter sm:text-6xl md:text-7xl">
+        <h1 className="mt-3 max-w-5xl overflow-hidden pt-[0.12em] font-condensed text-6xl font-black uppercase leading-[0.9] sm:text-7xl md:text-8xl">
           <motion.span
             className="block"
             initial={{ y: '100%' }}

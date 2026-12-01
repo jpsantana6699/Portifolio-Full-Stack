@@ -74,7 +74,7 @@ export default function SobrePage() {
             <div className="pt-16">
               <FadeUp>
                 <p className="label text-accent">{t('experience')}</p>
-                <h2 className="mt-4 text-3xl font-semibold tracking-tight text-paper md:text-4xl">Lev Negócios</h2>
+                <h2 className="mt-4 font-condensed text-5xl font-black uppercase text-paper md:text-6xl">Lev Negócios</h2>
                 <p className="mt-1 text-base text-muted">{t('levPeriod')}</p>
               </FadeUp>
 
@@ -88,7 +88,7 @@ export default function SobrePage() {
                     />
                     <FadeUp>
                       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                        <h3 className="text-xl font-semibold text-paper">{t(stage.titleKey)}</h3>
+                        <h3 className="font-condensed text-2xl font-black uppercase text-paper">{t(stage.titleKey)}</h3>
                         <span className="font-mono text-xs text-muted">{t(stage.periodKey)}</span>
                       </div>
                       <p className="mt-2 text-base text-muted">{t(stage.descKey)}</p>
@@ -105,7 +105,7 @@ export default function SobrePage() {
         <div className="mx-auto max-w-6xl">
           <FadeUp>
             <p className="label text-accent">{t('stack')}</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-5xl">{t('orbitTitle')}</h2>
+            <h2 className="mt-4 font-condensed text-5xl font-black uppercase leading-[0.9] md:text-7xl">{t('orbitTitle')}</h2>
           </FadeUp>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {stackGroups.map(({ labelKey, icon: Icon, items }, index) => (
@@ -116,7 +116,7 @@ export default function SobrePage() {
                       <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-line bg-ink text-accent">
                         <Icon className="h-4 w-4" />
                       </span>
-                      <h3 className="font-semibold">{t(labelKey)}</h3>
+                      <h3 className="font-condensed text-2xl font-black uppercase">{t(labelKey)}</h3>
                     </div>
                     <div className="mt-5 flex flex-wrap gap-1.5">
                       {items.map((item) => (

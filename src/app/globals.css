@@ -12,6 +12,7 @@
   --color-accent-ink: #061317;
   --font-display: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  --font-condensed: var(--font-big-shoulders), var(--font-inter-tight), sans-serif;
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -67,22 +68,13 @@ body {
   -webkit-mask-composite: source-in;
 }
 
-.portrait-shape {
-  mask-image: url('/images/jp-retrato.webp');
-  mask-size: contain;
-  mask-repeat: no-repeat;
-  mask-position: bottom center;
+html[data-intro='seen'] .intro-overlay {
+  display: none;
 }
 
 .bg-dots {
   background-image: radial-gradient(color-mix(in srgb, var(--color-tint) 90%, transparent) 1px, transparent 1px);
   background-size: 22px 22px;
-}
-
-@keyframes orbit {
-  to {
-    transform: rotate(360deg);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -32,7 +32,7 @@ export function Footer() {
         <FadeUp className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl border border-line bg-ink-2 px-6 py-16 text-center md:py-24">
           <div className="bg-grid absolute inset-0 opacity-60 [mask-image:radial-gradient(ellipse_at_center,#000_20%,transparent_70%)]" />
           <div className="relative">
-            <h2 className="mx-auto max-w-2xl text-3xl font-semibold tracking-tight md:text-5xl">{t('ctaBandTitle')}</h2>
+            <h2 className="mx-auto max-w-3xl font-condensed text-5xl font-black uppercase leading-[0.9] md:text-7xl">{t('ctaBandTitle')}</h2>
             <p className="mx-auto mt-5 max-w-xl text-muted">{t('ctaBandDesc')}</p>
             <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a

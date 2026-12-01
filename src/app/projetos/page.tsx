@@ -81,7 +81,7 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
         <div className="flex flex-1 flex-col gap-4 p-6 pt-3">
           <div>
-            <h2 className="text-2xl font-semibold tracking-tight">{project.title}</h2>
+            <h2 className="font-condensed text-4xl font-black uppercase leading-none">{project.title}</h2>
             <p className="mt-1 text-sm text-muted">{project.subtitle}</p>
           </div>
           {project.result && (

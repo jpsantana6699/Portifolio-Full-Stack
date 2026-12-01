@@ -1,19 +1,20 @@
-import { ExperienceProof } from './components/home/ExperienceProof';
-import { OrbitStack } from './components/home/OrbitStack';
-import { Process } from './components/home/Process';
-import { ProjectsTeaser } from './components/home/ProjectsTeaser';
-import { ServicesTilt } from './components/home/ServicesTilt';
-import { SpotlightHero } from './components/home/SpotlightHero';
+import { BuildSection } from './components/home/BuildSection';
+import { CinemaHero } from './components/home/CinemaHero';
+import { Faq } from './components/home/Faq';
+import { FeaturedWork } from './components/home/FeaturedWork';
+import { IntroGate } from './components/home/IntroGate';
+import { StickyProcess } from './components/home/StickyProcess';
 
 export default function Home() {
   return (
     <main>
-      <SpotlightHero />
-      <ServicesTilt />
-      <ExperienceProof />
-      <ProjectsTeaser />
-      <Process />
-      <OrbitStack />
+      <IntroGate>
+        <CinemaHero />
+        <BuildSection />
+        <StickyProcess />
+        <FeaturedWork />
+        <Faq />
+      </IntroGate>
     </main>
   );
 }

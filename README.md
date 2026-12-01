@@ -7,8 +7,8 @@ No ar em **https://joaopedrotech.netlify.app**.
 ## Stack
 
 - **Next.js 16** (App Router) + **React 18** + **TypeScript**
-- **Tailwind CSS 4** no visual
-- **Motion** nas animações (spotlight, cards 3D, scroll horizontal) e **Lenis** na rolagem suave
+- **Tailwind CSS 4** no visual; fontes Inter Tight, JetBrains Mono e Big Shoulders (títulos condensados) pelo `next/font`
+- **Motion** nas animações (intro, spotlight, processo fixo na rolagem, cards 3D) e **Lenis** na rolagem suave
 - **lucide-react** nos ícones
 - Tradução PT/EN pelo `LanguageContext`; projetos e links ficam em `src/app/data/`
 
@@ -16,7 +16,7 @@ No ar em **https://joaopedrotech.netlify.app**.
 
 | Rota | O que tem |
 |---|---|
-| `/` | Apresentação com foto, serviços, projetos em destaque, stack e como funciona |
+| `/` | Intro estilo terminal (uma vez por sessão), hero com foto, o que eu construo, processo passo a passo, trabalho em destaque e perguntas frequentes |
 | `/sobre` | História, linha do tempo da carreira, stack e currículo |
 | `/projetos` | Projetos com filtro por categoria (sistemas, sites, BI, pessoais) |
 | `/contato` | Formulário que abre o WhatsApp com a mensagem pronta (nada é salvo no site) |

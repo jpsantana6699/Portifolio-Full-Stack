@@ -3,12 +3,9 @@
 import { useEffect, useState } from 'react';
 import { Moon, Sun } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
+import { THEME_STORAGE_KEY } from './themeScript';
 
 type Theme = 'dark' | 'light';
-
-const STORAGE_KEY = 'theme';
-
-export const themeInitScript = `try{if(localStorage.getItem('${STORAGE_KEY}')==='light'){document.documentElement.dataset.theme='light'}}catch(e){}`;
 
 export function ThemeToggle({ className = '' }: { className?: string }) {
   const { t } = useLanguage();
@@ -23,7 +20,7 @@ export function ThemeToggle({ className = '' }: { className?: string }) {
     setTheme(next);
     document.documentElement.dataset.theme = next;
     try {
-      localStorage.setItem(STORAGE_KEY, next);
+      localStorage.setItem(THEME_STORAGE_KEY, next);
     } catch {
       return;
     }
